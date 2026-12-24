@@ -1,3 +1,5 @@
+![Kashir Market](docs/banner.jpg)
+
 # Kashir Market (كاشير ماركت)
 
 A point-of-sale app for small grocery shops in Egypt. It turns an Android phone into a cashier, a stock book and a customer credit book, in Arabic, and it works without internet.
